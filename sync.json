@@ -15,6 +15,11 @@
       "source": "https://flex2areo.github.io/",
       "package": "com.flex2areo.apptools15roothide",
       "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
+      "package": "cn.zqbb.hello.keyboard.ai",
+      "arch": "iphoneos-arm64e"
     }
   ]
 }
