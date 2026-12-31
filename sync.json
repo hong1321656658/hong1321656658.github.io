@@ -3,7 +3,7 @@
   "items": [
     {
       "source": "https://oryanfang.github.io/repo/",
-      "package": "com.oryanfang.xrkit",
+      "package": "com.xyrith.xrkit",
       "arch": "iphoneos-arm64e"
     }
   ]
