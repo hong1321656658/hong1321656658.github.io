@@ -5,6 +5,16 @@
       "source": "https://oryanfang.github.io/repo/",
       "package": "com.xyrith.xrkit",
       "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.htv123.com/",
+      "package": "com.xybp888.callassist16.dopamine.roothide",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://flex2areo.github.io/",
+      "package": "com.flex2areo.apptools15roothide",
+      "arch": "iphoneos-arm64e"
     }
   ]
 }
