@@ -1,62 +1,33 @@
-# king 的 Sileo 源模板
+# king 的 Sileo 源
 
-## 目录结构
-- `Release` — 源的基本信息（名字、架构），改成你自己的
-- `Packages` / `Packages.gz` / `Packages.bz2` — 包索引，由脚本自动生成，不要手改
-- `debs/` — 放 .deb 插件包
-- `depictions/` — （可选）Sileo 原生详情页 JSON
-- `CydiaIcon.png` — （可选）源图标，放在根目录，Sileo 会自动显示
-- `update_packages.py` — 索引生成脚本
+欢迎来到 king 的个人越狱源 👋
 
-## 日常更新流程
-1. 把新的 .deb 放进 `debs/`
-2. 运行 `python3 update_packages.py`
-3. 把整个目录上传/推送到托管处
-用户在 Sileo 里刷新源就能看到新包。
+这里收录我日常在用、亲自测试过的 iOS 越狱插件，追求稳定、实用、不臃肿。每个插件上架前都会在自己的设备上验证可用，放心添加。
 
-## 托管（免费，任选其一）
-- GitHub Pages：建一个公开仓库，把本目录内容推上去，在仓库 Settings → Pages 开启，
-  源地址就是 https://你的用户名.github.io/仓库名/
-- Cloudflare Pages / Netlify / Vercel：拖拽上传目录即可
-- 自己的服务器：任何能提供 HTTPS 静态文件的服务器都行
+## 添加源
 
-## 在 Sileo 里添加
-Sileo → 软件源 → + → 输入上面的源地址。
-注意：Sileo 要求 HTTPS，地址末尾带不带 / 都可以。
+在 Sileo 中打开「软件源」→ 右上角「+」，输入：
 
-## .deb 包怎么打
-一个插件 .deb 本质是目录结构 + DEBIAN/control 文件，例如：
+```
+https://hong1321656658.github.io/
+```
 
-    MyTweak/
-      DEBIAN/control
-      Library/MobileSubstrate/DynamicLibraries/MyTweak.dylib
-      Library/MobileSubstrate/DynamicLibraries/MyTweak.plist
-      Library/PreferenceBundles/MyTweakPrefs.bundle/...
+## 支持环境
 
-control 文件示例：
+- iOS 15.0 及以上
+- rootless 越狱（Dopamine 等）/ iphoneos-arm64
+- 部分插件同时提供 iphoneos-arm64e 版本
 
-    Package: com.king.mytweak
-    Name: MyTweak
-    Version: 1.0
-    Architecture: iphoneos-arm64
-    Description: 插件说明
-    Maintainer: king
-    Author: king
-    Section: Tweaks
-    Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-    Depiction: https://你的源地址/depictions/com.king.mytweak.json
-    SileoDepiction: https://你的源地址/depictions/com.king.mytweak.json
+## 已收录插件
 
-打包命令（Mac/Linux）：
-    dpkg-deb -b -Zgzip MyTweak com.king.mytweak_1.0_iphoneos-arm64.deb
-没有 dpkg-deb 时可以用 Theos（make package）直接产出 .deb。
+| 插件 | 版本 | 说明 |
+| --- | --- | --- |
+| 居中通知弹窗 | 3.0 | 桌面和其他 App 内居中通知弹窗，锁屏保持系统原样，流光描边；点一下分屏，双击打开设置，左右滑关闭 |
 
-架构选哪个：
-- iphoneos-arm64：rootless 越狱（Dopamine 等，iOS 15+ 主流）
-- iphoneos-arm64e：部分 rootful/旧环境
-两个架构的包可以共存于同一个源，Release 里已声明两者。
+## 说明
 
-## 注意
-- Package 字段（com.king.xxx）是插件的唯一标识，发布后不要改，改了会被当成新插件
-- 每次更新必须提升 Version，否则用户收不到更新
-- 不要盗传付费插件，会被各大源拉黑
+- 插件版权归原作者所有，本源仅做收录与分发，如有侵权请联系删除
+- 安装前请确认插件与你的 iOS 版本、越狱环境兼容
+- 遇到问题欢迎反馈，我会及时更新或下架有问题的包
+
+祝玩得开心 🎉
