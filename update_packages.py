@@ -59,6 +59,11 @@ def main():
                 control = '\n'.join(lines).rstrip()
                 for k, v in info.items():
                     control += f"\n{k}: {v}" 
+        # 统一分类：只保留 RootHide / System / zqbb 三个
+        sec = re.search(r'^Section: (.+)$', control, re.M)
+        cur = sec.group(1).strip() if sec else ''
+        new = 'System' if cur == 'System' else ('zqbb' if 'zqbb' in cur else 'RootHide')
+        control = re.sub(r'^Section: .+$', f'Section: {new}', control, flags=re.M) if sec else control + f'\nSection: {new}'
         raw = open(path, 'rb').read()
         entries.append(
             f"{control}\n"
