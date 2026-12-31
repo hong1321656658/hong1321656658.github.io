@@ -136,5 +136,21 @@
     "Sileodepiction": "https://sini921.github.io/repo/sileodepiction/dockx/js.json",
     "Author": "udevs",
     "Section": "越狱插件"
+  },
+  "com.82flex.panoramicview|iphoneos-arm64e": {
+    "Name": "PanoramicView",
+    "Description": "Two apps, full size, one swipe apart.",
+    "Icon": "https://apt.82flex.com/icons/6af95d6263c35564626b7271.png",
+    "Depiction": "https://havoc.app/depiction/panoramic",
+    "Author": "82Flex",
+    "Section": "Tweaks"
+  },
+  "com.82flex.singlemute|iphoneos-arm64e": {
+    "Name": "Single Mute",
+    "Description": "Just a single mute icon on the status bar of iOS.",
+    "Icon": "https://apt.82flex.com/icons/670040a6cadff093998f20a6.png",
+    "Depiction": "https://havoc.app/depiction/singlemute",
+    "Author": "82Flex <82flex@gmail.com>",
+    "Section": "Tweaks"
   }
 }
