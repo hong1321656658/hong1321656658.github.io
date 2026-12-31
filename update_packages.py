@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """扫描 debs/ 下的 .deb，生成 Packages / Packages.gz / Packages.bz2。
 用法：把 .deb 放进 debs/，运行 python3 update_packages.py，然后上传整个目录。"""
-import hashlib, gzip, bz2, io, tarfile, os, sys
+import hashlib, gzip, bz2, io, tarfile, os, sys, json, re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
@@ -35,6 +35,23 @@ def main():
             continue
         path = os.path.join(debs_dir, fn)
         control = read_control(path).strip()
+        # 合并 meta.json 里的上游介绍（名称/描述/图标/详情页），覆盖 control 里的同名字段
+        meta_path = os.path.join(ROOT, 'meta.json')
+        if os.path.exists(meta_path):
+            meta = json.load(open(meta_path, encoding='utf-8'))
+            pkg = re.search(r'^Package: (.+)$', control, re.M)
+            arc = re.search(r'^Architecture: (.+)$', control, re.M)
+            info = meta.get(f"{pkg.group(1).strip()}|{arc.group(1).strip()}") if pkg and arc else None
+            if info:
+                lines, skip = [], False
+                for line in control.split('\n'):
+                    if re.match(r'^[A-Za-z-]+: ', line):
+                        skip = line.split(':')[0] in info
+                    if not skip:
+                        lines.append(line)
+                control = '\n'.join(lines).rstrip()
+                for k, v in info.items():
+                    control += f"\n{k}: {v}" 
         raw = open(path, 'rb').read()
         entries.append(
             f"{control}\n"

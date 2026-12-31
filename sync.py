@@ -53,6 +53,14 @@ def main():
         if not upstream:
             print(f'[跳过] {package}: 上游源里没找到 {arch} 版本'); continue
         latest = max(upstream, key=lambda p: version_key(p['Version']))
+        # 保存上游的介绍信息（名称/描述/图标/详情页），供索引合并
+        meta_path = os.path.join(ROOT, 'meta.json')
+        meta = json.load(open(meta_path, encoding='utf-8')) if os.path.exists(meta_path) else {}
+        keep = {k: latest[k] for k in ('Name','Description','Icon','Depiction','Sileodepiction','Author','Section') if latest.get(k)}
+        if keep and meta.get(f'{package}|{arch}') != keep:
+            meta[f'{package}|{arch}'] = keep
+            json.dump(meta, open(meta_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+            changed = True
         filename = f"{package}_{latest['Version']}_{arch}.deb"
         dest = os.path.join(DEBS, filename)
         if os.path.exists(dest):
