@@ -10,7 +10,7 @@ Description: 屏蔽App Store更新提示(Block App Store Updates)!
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.disupdateapp
 Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.disupdateapp
 Author: zqbb
-Section: Tweaks
+Section: RootHide
 Filename: ./debs/cn.zqbb.disupdateapp_2.0.0-6_iphoneos-arm64e.deb
 Size: 129804
 MD5sum: cde720ec3a3c718948f181cfc1a96b67
@@ -29,7 +29,7 @@ Name: Hello 120Hz
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
 Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
 Author: zqbb
-Section: zqbb Tweaks
+Section: zqbb
  - Unlock dynamic refresh rate from 80hz to 120hz
  - .
  - 解锁动态刷新率80hz到120hz.
@@ -51,7 +51,7 @@ Description: 越狱插件、依赖与文件的可视化备份和恢复
 Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hello.jailport.png
 Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.hello.jailport
 Author: zqbb
-Section: Applications
+Section: RootHide
 Filename: ./debs/cn.zqbb.hello.jailport_1.0.6-4_iphoneos-arm64e.deb
 Size: 590506
 MD5sum: eaddd6511ea98d5f62576c6eb522ada1
@@ -71,7 +71,7 @@ Description: Quickly activate AI mode.
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
 Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
 Author: zqbb
-Section: zqbb Tweaks
+Section: zqbb
 Filename: ./debs/cn.zqbb.hello.keyboard.ai_6.8.0-14_iphoneos-arm64e.deb
 Size: 8226892
 MD5sum: 4d11fb1c8c3e6a51d6689d0467dc97b9
@@ -89,12 +89,31 @@ Description: Relaxin 挂载器!
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.mnt.png
 Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.mnt
 Author: zqbb
-Section: zqbb Tweaks
+Section: zqbb
 Filename: ./debs/cn.zqbb.hello.mnt_1.2.2_iphoneos-arm64e.deb
 Size: 862340
 MD5sum: 3cd0b4b46e1ad565579462beaa31f8a4
 SHA1: 654139e2062d51b6024880b5751942887e217981
 SHA256: 3df40e2bcc485887dd071022db493557c685bd96424629bd9b0846bf6e2ffe83
+
+Package: cn.zqbb.helloarea
+Maintainer: zqbb
+Depends: mobilesubstrate (>= 0.9.5000)
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.helloarea
+Architecture: iphoneos-arm64
+Version: 0.0.3
+Installed-Size: 304
+Name: Hello Area
+Description: 设置底栏高度!
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.helloarea
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.helloarea
+Author: zqbb
+Section: RootHide
+Filename: ./debs/cn.zqbb.helloarea_0.0.3_iphoneos-arm64.deb
+Size: 55548
+MD5sum: ce1f6622e0a6961bd2cea6a77163b1fb
+SHA1: 7436c44b3674136a798308f3a4349dae9c81ccc1
+SHA256: 6983e14639097ef8f4d5d264fa8b4656b101a0aec9d01222d99b177107c78690
 
 Package: cn.zqbb.inject.manager
 Depends: firmware (>= 15.0)
@@ -126,7 +145,7 @@ Name: floatingView
 Description: 分屏，不必太复杂，一切从简即可。（无验证免费了）
 Icon: https://s1.imagehub.cc/images/2025/01/11/a6ee9b7d3555d062c59b68c2c71c7406.png
 Author: be-huge
-Section: Tweaks
+Section: RootHide
 Filename: ./debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
 Size: 1771916
 MD5sum: 3bf0931839721cdf0a57e710ac19f07e
@@ -142,7 +161,7 @@ Installed-Size: 6252
 Name: AppTools15-17(Roothide)
 Description: AppTools for iOS15-17 Roothide
 Author: aReo
-Section: Tweaks
+Section: RootHide
 Filename: ./debs/com.flex2areo.apptools15roothide_3.1.1_iphoneos-arm64e.deb
 Size: 2640796
 MD5sum: 0b948c07c37b7952613fdd93c94085ef
@@ -180,12 +199,50 @@ Name: CCSupport
 Description: Support tweak for CC modules!
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
 Author: opa334
-Section: Tweaks
+Section: RootHide
 Filename: ./debs/com.opa334.ccsupport_1.3.13-2-15+debug_iphoneos-arm64e.deb
 Size: 78138
 MD5sum: c08c9a3794e51d9d6ec64434f812b2ce
 SHA1: 5be2c804015f0c45ec4661e1e833165972b4b312
 SHA256: 51ff0060cb88235b1e098b8c5a550ed6280313ed29b42d5d4c809109b0e498bc
+
+Package: com.sini921.folderpro
+Maintainer: SINI
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.1-39
+Installed-Size: 1524
+Name: FolderPro(roothide)
+Description: 文件夹简单优化
+Icon: https://sini921.github.io/repo/sileodepiction/icon/folderpro.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/folderpro/js.json
+Author: SINI
+Section: RootHide
+Filename: ./debs/com.sini921.folderpro_0.0.1-39_iphoneos-arm64e.deb
+Size: 520926
+MD5sum: 54880328e9d0b3d005722d818e683e5c
+SHA1: 797ce86cbc98b0c6acb766ed00d1df6efbef4eea
+SHA256: 49bbe6026806cb8bdd16de82df19a700e3e2803bef851411534d78f89af64ade
+
+Package: com.udevs.dockx
+Depends: mobilesubstrate, preferenceloader, firmware(>=14.0)
+Maintainer: udevs
+Conflicts: com.restiveconch.actionbar
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.udevs.dockx/depiction.json
+Architecture: iphoneos-arm64
+Version: 2.6.2
+Installed-Size: 2068
+Name: DockX(rootless)
+Description: 键盘底部增加快捷按钮
+Icon: https://sini921.github.io/repo/sileodepiction/icon/dockx.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/dockx/js.json
+Author: udevs
+Section: RootHide
+Filename: ./debs/com.udevs.dockx_2.6.2_iphoneos-arm64.deb
+Size: 420784
+MD5sum: d0ace1cb589be425b803008454ee3153
+SHA1: c0fd7ef5842c12e5355ea85104d0022b5c08e256
+SHA256: b22d5b13958a9ea1d60a138be6e0775da0049699229c1ee159d457ee982610b8
 
 Package: com.wkk.filzacrack
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -198,7 +255,7 @@ Name: Filza Crack
 Description: Filza Crack
 Icon: https://s1.imagehub.cc/images/2025/04/02/754b2bb601bad95dca5cb982e7d926af.jpeg
 Author: Netskao
-Section: Tweaks
+Section: RootHide
 Filename: ./debs/com.wkk.filzacrack_1.1-9_iphoneos-arm64e.deb
 Size: 39714
 MD5sum: f92cfd12b06818736287b6125151e664
@@ -216,7 +273,7 @@ Name: iCleaner Pro
 Description: 真正的iOS系统清理和管理实用程序，默认简体中文。
 Icon: https://s1.imagehub.cc/images/2025/01/01/3c86578830a5a4b2897f2780576e07a9.jpeg
 Author: Ivano Bilenchi
-Section: 应用程序
+Section: RootHide
 Filename: ./debs/com.wkk.icleanerpro_7.10.0_iphoneos-arm64e.deb
 Size: 1108244
 MD5sum: 0bc1225c0de28430eb0ce4789e4cfbbf
@@ -234,7 +291,7 @@ Name: StoreSwitcher2
 Description: App Store 账户快速切换，优化了账号切换逻辑，已汉化。
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Author: 苏苏
-Section: Tweaks
+Section: RootHide
 Filename: ./debs/com.wkk.storeswitcher2_1.0.7_iphoneos-arm64e.deb
 Size: 20772
 MD5sum: b632c2702cca55aeeacc6affaf6449af
@@ -246,7 +303,7 @@ Name: 居中通知弹窗
 Description: 桌面和其他App居中通知弹窗，锁屏系统原样，流光描边，点一下FV分屏，双击打开设置，左右滑关闭
 Maintainer: Xiaoying
 Author: Xiaoying
-Section: Tweaks
+Section: RootHide
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 3.0
@@ -271,7 +328,7 @@ Name: 电话助手iOS16-正式版(Roothide)
 Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
 Depiction: https://apt.htv123.com/depictions/ababbc66479b67b94897ed73d4f669eedd88d98404032e5f541e54f7199b54b8.html
 Author: xybp888
-Section: Tweaks
+Section: RootHide
 Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.9.0_iphoneos-arm64e.deb
 Size: 3301592
 MD5sum: dc831c27424df15443f34635987aa787
@@ -287,7 +344,7 @@ Priority: standard
 Name: Dopamine BaseBin Link
 Description: 解决无根越狱某些情况下（使用一键挂载脚本）缺失一些运行库的问题（毕竟opa334不开放挂载）
 Author: opa334 <opa334@protonmail.com>
-Section: Tweaks
+Section: RootHide
 Filename: ./debs/dopamine-basebin-link_1.0_iphoneos-arm64.deb
 Size: 1096
 MD5sum: 1952c0b1bdc1e6f81d470886b41a5371

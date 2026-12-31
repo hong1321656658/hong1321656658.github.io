@@ -112,5 +112,29 @@
     "Description": "解决无根越狱某些情况下（使用一键挂载脚本）缺失一些运行库的问题（毕竟opa334不开放挂载）",
     "Author": "opa334 <opa334@protonmail.com>",
     "Section": "Tweaks"
+  },
+  "cn.zqbb.helloarea|iphoneos-arm64": {
+    "Name": "Hello Area",
+    "Description": "设置底栏高度!",
+    "Icon": "https://rootless.002599.xyz/web/icon/cn.zqbb.helloarea",
+    "Sileodepiction": "https://rootless.002599.xyz/web/cn.zqbb.helloarea",
+    "Author": "zqbb",
+    "Section": "Tweaks"
+  },
+  "com.sini921.folderpro|iphoneos-arm64e": {
+    "Name": "FolderPro(roothide)",
+    "Description": "文件夹简单优化",
+    "Icon": "https://sini921.github.io/repo/sileodepiction/icon/folderpro.png",
+    "Sileodepiction": "https://sini921.github.io/repo/sileodepiction/folderpro/js.json",
+    "Author": "SINI",
+    "Section": "越狱插件"
+  },
+  "com.udevs.dockx|iphoneos-arm64": {
+    "Name": "DockX(rootless)",
+    "Description": "键盘底部增加快捷按钮",
+    "Icon": "https://sini921.github.io/repo/sileodepiction/icon/dockx.png",
+    "Sileodepiction": "https://sini921.github.io/repo/sileodepiction/dockx/js.json",
+    "Author": "udevs",
+    "Section": "越狱插件"
   }
 }
