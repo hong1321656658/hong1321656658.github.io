@@ -60,6 +60,31 @@
       "source": "https://apt.002599.xyz/",
       "package": "cn.zqbb.helloarea",
       "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://Wkkyy00.github.io/",
+      "package": "com.wkk.filzacrack",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://Wkkyy00.github.io/",
+      "package": "com.be-huge.floating-view",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://Wkkyy00.github.io/",
+      "package": "com.wkk.icleanerpro",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://Wkkyy00.github.io/",
+      "package": "com.wkk.storeswitcher2",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://Wkkyy00.github.io/",
+      "package": "dopamine-basebin-link",
+      "arch": "iphoneos-arm64"
     }
   ]
 }
