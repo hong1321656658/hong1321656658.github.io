@@ -1,0 +1,15 @@
+Package: com.xiaoying.centerbanner
+Name: 居中通知弹窗
+Description: 桌面和其他App居中通知弹窗，锁屏系统原样，流光描边，点一下FV分屏，双击打开设置，左右滑关闭
+Maintainer: Xiaoying
+Author: Xiaoying
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 3.0
+Installed-Size: 584
+Filename: ./debs/com.xiaoying.centerbanner_3.0_iphoneos-arm64.deb
+Size: 81272
+MD5sum: 64710515df55f3eacc945572a06a3065
+SHA1: 9926954d727cfec9ca8020e80384030a5bf9d7f8
+SHA256: 017927bb70321a3cc30fdeaf85d4c67564396092d14e60bef2667e8944befded
