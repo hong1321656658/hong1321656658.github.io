@@ -105,6 +105,11 @@
       "source": "https://apt.82flex.com/",
       "package": "com.82flex.singlemute",
       "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://Wkkyy00.github.io/",
+      "package": "com.wkk.wxglhook",
+      "arch": "iphoneos-arm64e"
     }
   ]
 }
