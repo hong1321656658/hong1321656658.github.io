@@ -1,3 +1,169 @@
+Package: cn.zqbb.disupdateapp
+Name: Hello App 
+Description: 屏蔽App Store更新提示(Block App Store Updates)!
+Maintainer: zqbb
+Author: zqbb
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.disupdateapp
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.disupdateapp
+Architecture: iphoneos-arm64e
+Version: 2.0.0-6
+Installed-Size: 720
+Filename: ./debs/cn.zqbb.disupdateapp_2.0.0-6_iphoneos-arm64e.deb
+Size: 129804
+MD5sum: cde720ec3a3c718948f181cfc1a96b67
+SHA1: a999c2b1c8856ed4485856c76572e72fef7b2360
+SHA256: 8b636260cec451024da0c620602d798533b87d97634991cd531504a79958908f
+
+Package: cn.zqbb.fix120hz
+Name: Hello 120Hz
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Maintainer: zqbb
+Author: zqbb
+Section: zqbb Tweaks
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+Architecture: iphoneos-arm64e
+Version: 3.3.3-13
+Installed-Size: 5980
+Filename: ./debs/cn.zqbb.fix120hz_3.3.3-13_iphoneos-arm64e.deb
+Size: 1730086
+MD5sum: 26151d56dceeaef5ec42f4e1e4973399
+SHA1: 15bd8a046ad1e9e4e059b180459159b7c4c5c97f
+SHA256: eed97630e540786e709937500a040abc36de5b678ebdab8ea9b8453168f3e45c
+
+Package: cn.zqbb.hello.jailport
+Name: HelloJailPort
+Description: 越狱插件、依赖与文件的可视化备份和恢复
+Maintainer: zqbb
+Author: zqbb
+Section: Applications
+Depends: firmware (>= 15.0), apt, dpkg, coreutils, tar
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hello.jailport.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.jailport
+Architecture: iphoneos-arm64e
+Version: 1.0.6-4
+Installed-Size: 1520
+Filename: ./debs/cn.zqbb.hello.jailport_1.0.6-4_iphoneos-arm64e.deb
+Size: 590506
+MD5sum: eaddd6511ea98d5f62576c6eb522ada1
+SHA1: de9b0a90960b5d2f38337ab3428bd2daefe676d4
+SHA256: e4d09324ef2b8db1e127aab3f901d7b22b1b6e304e7cade0233076a0c039a410
+
+Package: cn.zqbb.hello.keyboard.ai
+Name: Hello 键盘侠 (roothide)
+Description: Quickly activate AI mode.
+Maintainer: zqbb
+Author: zqbb
+Section: zqbb Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+Conflicts: com.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64e
+Version: 6.8.0-14
+Installed-Size: 31596
+Filename: ./debs/cn.zqbb.hello.keyboard.ai_6.8.0-14_iphoneos-arm64e.deb
+Size: 8226892
+MD5sum: 4d11fb1c8c3e6a51d6689d0467dc97b9
+SHA1: e9928e8cbe510fc49923925c38848ec18cde92ef
+SHA256: 550e7440dda74a198c870f562e2a204f6e5fd3b72f6bdb24f18a4a63a9b47fc1
+
+Package: cn.zqbb.hello.mnt
+Name: HelloMnt
+Description: Relaxin 挂载器!
+Maintainer: zqbb
+Author: zqbb
+Section: zqbb Tweaks
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.mnt.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.mnt
+Architecture: iphoneos-arm64e
+Version: 1.2.2
+Installed-Size: 3172
+Filename: ./debs/cn.zqbb.hello.mnt_1.2.2_iphoneos-arm64e.deb
+Size: 862340
+MD5sum: 3cd0b4b46e1ad565579462beaa31f8a4
+SHA1: 654139e2062d51b6024880b5751942887e217981
+SHA256: 3df40e2bcc485887dd071022db493557c685bd96424629bd9b0846bf6e2ffe83
+
+Package: cn.zqbb.inject.manager
+Name: RootHide Inject Manager
+Depends: firmware (>= 15.0)
+Description: Configuare RootHide's Features
+Maintainer: zqbb
+Author: zqbb, roothide
+Section: System
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.inject.manager
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.inject.manager
+Architecture: iphoneos-arm64e
+Version: 3.3.0-1
+Installed-Size: 928
+Filename: ./debs/cn.zqbb.inject.manager_3.3.0-1_iphoneos-arm64e.deb
+Size: 402136
+MD5sum: 9861e3ff6b4ec469c7e442723a7b5fff
+SHA1: 197a00e3c47b333f7853d9d9c2c4fd329306ce5a
+SHA256: 3165a2e9dab634734a6f9c084665a18fc4866c9843065c40895a93a1a23548ec
+
+Package: com.flex2areo.apptools15roothide
+Name: AppTools15-17(Roothide)
+Depends: mobilesubstrate
+Description: AppTools for iOS15-17 Roothide
+Maintainer: aReo
+Author: aReo
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.1.1
+Installed-Size: 6252
+Filename: ./debs/com.flex2areo.apptools15roothide_3.1.1_iphoneos-arm64e.deb
+Size: 2640796
+MD5sum: 0b948c07c37b7952613fdd93c94085ef
+SHA1: 4e9ed0673d7a0fc6a742bf1f8adb99063dcbd54e
+SHA256: ac61d26e94f35ab18d4251ace9e87d96b5014047afa4bdee14330ccec208ac36
+
+Package: com.opa334.altlist
+Name: AltList
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp
+Depends: firmware (>=7.0)
+Description: A modern AppList alternative
+Maintainer: opa334
+Author: opa334
+Section: System
+Tag: role::developer
+Architecture: iphoneos-arm64e
+Version: 1.0.11
+Installed-Size: 340
+Filename: ./debs/com.opa334.altlist_1.0.11_iphoneos-arm64e.deb
+Size: 27902
+MD5sum: f1cfdb97679bc2b30b2918220ee9351f
+SHA1: 9eef53971a1a30e13cfc2adf3a18b655dd2d9eb2
+SHA256: 7d145977d3fbcd5030564dc429e18f7456c29f92020c36f32e61d4a82418f737
+
+Package: com.opa334.ccsupport
+Name: CCSupport
+Depends: mobilesubstrate, firmware (>=11.0)
+Provides: com.ioscreatix.silo
+Replaces: com.ioscreatix.silo
+Conflicts: com.ioscreatix.silo
+Description: Support tweak for CC modules!
+Maintainer: opa334
+Author: opa334
+Section: Tweaks
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
+Architecture: iphoneos-arm64e
+Version: 1.3.13-2-15+debug
+Installed-Size: 716
+Filename: ./debs/com.opa334.ccsupport_1.3.13-2-15+debug_iphoneos-arm64e.deb
+Size: 78138
+MD5sum: c08c9a3794e51d9d6ec64434f812b2ce
+SHA1: 5be2c804015f0c45ec4661e1e833165972b4b312
+SHA256: 51ff0060cb88235b1e098b8c5a550ed6280313ed29b42d5d4c809109b0e498bc
+
 Package: com.xiaoying.centerbanner
 Name: 居中通知弹窗
 Description: 桌面和其他App居中通知弹窗，锁屏系统原样，流光描边，点一下FV分屏，双击打开设置，左右滑关闭
@@ -14,21 +180,41 @@ MD5sum: 64710515df55f3eacc945572a06a3065
 SHA1: 9926954d727cfec9ca8020e80384030a5bf9d7f8
 SHA256: 017927bb70321a3cc30fdeaf85d4c67564396092d14e60bef2667e8944befded
 
-Package: com.xyrith.xrkit
-Name: xrkit
-Description: All-in-one tweak for iOS 17: Home Screen, Lock Screen, Control Center and App Switcher. Only tested on iOS 17.3.1; requires a roothide jailbreak.
-Maintainer: xyrith
-Author: xyrith
+Package: com.xybp888.callassist16.dopamine.roothide
+Name: 电话助手iOS16-正式版(Roothide)
+Version: 3.9.0
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
 Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Depiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/
-SileoDepiction: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/depiction.json
-Icon: https://oryanfang.github.io/repo/depictions/com.xyrith.xrkit/icon.png
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Conflicts: 
+Replaces: 
+Priority: optional
 Architecture: iphoneos-arm64e
-Version: 0.3.4
-Installed-Size: 3576
-Filename: ./debs/com.xyrith.xrkit_0.3.4_iphoneos-arm64e.deb
-Size: 296044
-MD5sum: a1452574711ec044c465515b018ba291
-SHA1: 9f3dbe28be9d785b2e0b6960c5334af467dd6cf1
-SHA256: 156668f54a0b59e88688e8f5e76b1b1cc4c1d01d3a7ddd4703e7c06550e467f7
+Author: xybp888
+dev: xybp888
+Homepage: https://apt.htv123.com/
+Maintainer: xybp888
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.9.0_iphoneos-arm64e.deb
+Size: 3301592
+MD5sum: dc831c27424df15443f34635987aa787
+SHA1: b0aaabe68ce8484235d499f008e1205784471e93
+SHA256: 1f84bcff89c5c2bf6ff9f6493e094d10066134d25206e2334e1d9b03262dc255
+
+Package: preferenceloader.top
+Description: load preferences in style
+Maintainer: ProcursusTeam <support@procurs.us>
+Author: Dhinak G <dhinak@dhinak.net>
+Name: PreferenceLoader (Top)
+Depends: mobilesubstrate
+Section: System
+Conflicts: preferenceloader, preferenceloader.rootless, preferenceloader.rootless.top
+Replaces: preferenceloader, preferenceloader.rootless, preferenceloader.rootless.top
+Provides: preferenceloader (= 2.2.6)
+Architecture: iphoneos-arm64e
+Version: 2.2.8-2
+Installed-Size: 340
+Filename: ./debs/preferenceloader.top_2.2.8-2_iphoneos-arm64e.deb
+Size: 15098
+MD5sum: b94427c4db4fe7243753c4e93eae0eb6
+SHA1: b7909746ad52e04460ba9a01eb2d52aff67d1cf4
+SHA256: 35f3342791e766bcf034cd2f29200ab8e6be5bcf7ef253e1cc4a3a462bbb9172
