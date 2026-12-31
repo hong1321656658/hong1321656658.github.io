@@ -85,6 +85,16 @@
       "source": "https://Wkkyy00.github.io/",
       "package": "dopamine-basebin-link",
       "arch": "iphoneos-arm64"
+    },
+    {
+      "source": "https://sini921.github.io/",
+      "package": "com.sini921.folderpro",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://sini921.github.io/",
+      "package": "com.udevs.dockx",
+      "arch": "iphoneos-arm64"
     }
   ]
 }
