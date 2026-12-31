@@ -2,11 +2,6 @@
   "说明": "自动同步配置：每项是一个要跟随的上游插件。source 是上游源地址，package 是插件包名，arch 是架构。想加插件就往 items 里加一项。",
   "items": [
     {
-      "source": "https://oryanfang.github.io/repo/",
-      "package": "com.xyrith.xrkit",
-      "arch": "iphoneos-arm64e"
-    },
-    {
       "source": "https://apt.htv123.com/",
       "package": "com.xybp888.callassist16.dopamine.roothide",
       "arch": "iphoneos-arm64e"
@@ -18,7 +13,52 @@
     },
     {
       "source": "https://apt.002599.xyz/",
+      "package": "com.opa334.altlist",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
+      "package": "com.opa334.ccsupport",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
+      "package": "cn.zqbb.fix120hz",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
+      "package": "cn.zqbb.disupdateapp",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
       "package": "cn.zqbb.hello.keyboard.ai",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
+      "package": "cn.zqbb.hello.jailport",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
+      "package": "cn.zqbb.hello.mnt",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
+      "package": "preferenceloader.top",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
+      "package": "cn.zqbb.inject.manager",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.002599.xyz/",
+      "package": "cn.zqbb.helloarea",
       "arch": "iphoneos-arm64e"
     }
   ]

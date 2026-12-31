@@ -70,6 +70,10 @@ def main():
                 os.remove(os.path.join(DEBS, fn))
                 print(f'[删除旧版] {fn}')
         changed = True
+    # 清理已移除的插件
+    for fn in os.listdir(DEBS):
+        if fn.startswith('com.xyrith.xrkit_'):
+            os.remove(os.path.join(DEBS, fn)); print(f'[移除] {fn}')
     # 重建索引（包含手动上传的包）
     sys.path.insert(0, ROOT)
     import update_packages
