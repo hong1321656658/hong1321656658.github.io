@@ -95,6 +95,16 @@
       "source": "https://sini921.github.io/",
       "package": "com.udevs.dockx",
       "arch": "iphoneos-arm64"
+    },
+    {
+      "source": "https://apt.82flex.com/",
+      "package": "com.82flex.panoramicview",
+      "arch": "iphoneos-arm64e"
+    },
+    {
+      "source": "https://apt.82flex.com/",
+      "package": "com.82flex.singlemute",
+      "arch": "iphoneos-arm64e"
     }
   ]
 }
