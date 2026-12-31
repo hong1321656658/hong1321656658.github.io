@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """扫描 debs/ 下的 .deb，生成 Packages / Packages.gz / Packages.bz2。
 用法：把 .deb 放进 debs/，运行 python3 update_packages.py，然后上传整个目录。"""
-import hashlib, gzip, bz2, io, tarfile, os, sys, json, re
+import hashlib, gzip, bz2, io, tarfile, os, sys, json, re, subprocess
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
@@ -19,6 +19,9 @@ def read_control(deb_path):
             if size % 2:
                 f.read(1)
             if name.startswith('control.tar'):
+                if name.endswith('.zst'):
+                    data = subprocess.run(['zstd', '-dc'], input=data, capture_output=True, check=True).stdout
+                    name = 'control.tar'
                 mode = {'control.tar.gz': 'r:gz', 'control.tar.bz2': 'r:bz2',
                         'control.tar.xz': 'r:xz', 'control.tar': 'r:'}.get(name, 'r:*')
                 with tarfile.open(fileobj=io.BytesIO(data), mode=mode) as tar:
@@ -34,7 +37,11 @@ def main():
         if not fn.endswith('.deb'):
             continue
         path = os.path.join(debs_dir, fn)
-        control = read_control(path).strip()
+        try:
+            control = read_control(path).strip()
+        except Exception as e:
+            print(f'跳过无法解析的包 {fn}: {e}')
+            continue
         # 合并 meta.json 里的上游介绍（名称/描述/图标/详情页），覆盖 control 里的同名字段
         meta_path = os.path.join(ROOT, 'meta.json')
         if os.path.exists(meta_path):
