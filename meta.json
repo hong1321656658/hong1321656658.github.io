@@ -1,0 +1,116 @@
+{
+  "com.xybp888.callassist16.dopamine.roothide|iphoneos-arm64e": {
+    "Name": "电话助手iOS16-正式版(Roothide)",
+    "Description": "电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件",
+    "Depiction": "https://apt.htv123.com/depictions/ababbc66479b67b94897ed73d4f669eedd88d98404032e5f541e54f7199b54b8.html",
+    "Author": "xybp888",
+    "Section": "Tweaks"
+  },
+  "com.flex2areo.apptools15roothide|iphoneos-arm64e": {
+    "Name": "AppTools15-17(Roothide)",
+    "Description": "AppTools for iOS15-17 Roothide",
+    "Author": "aReo",
+    "Section": "Tweaks"
+  },
+  "com.opa334.altlist|iphoneos-arm64e": {
+    "Name": "AltList",
+    "Description": "A modern AppList alternative",
+    "Depiction": "https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp",
+    "Author": "opa334",
+    "Section": "System"
+  },
+  "com.opa334.ccsupport|iphoneos-arm64e": {
+    "Name": "CCSupport",
+    "Description": "Support tweak for CC modules!",
+    "Depiction": "http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp",
+    "Author": "opa334",
+    "Section": "Tweaks"
+  },
+  "cn.zqbb.fix120hz|iphoneos-arm64e": {
+    "Name": "Hello 120Hz",
+    "Icon": "https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz",
+    "Sileodepiction": "https://rootless.002599.xyz/web/cn.zqbb.fix120hz",
+    "Author": "zqbb",
+    "Section": "zqbb Tweaks\n - Unlock dynamic refresh rate from 80hz to 120hz\n - .\n - 解锁动态刷新率80hz到120hz."
+  },
+  "cn.zqbb.disupdateapp|iphoneos-arm64e": {
+    "Name": "Hello App",
+    "Description": "屏蔽App Store更新提示(Block App Store Updates)!",
+    "Icon": "https://rootless.002599.xyz/web/icon/cn.zqbb.disupdateapp",
+    "Sileodepiction": "https://rootless.002599.xyz/web/cn.zqbb.disupdateapp",
+    "Author": "zqbb",
+    "Section": "Tweaks"
+  },
+  "cn.zqbb.hello.keyboard.ai|iphoneos-arm64e": {
+    "Name": "Hello 键盘侠 (roothide)",
+    "Description": "Quickly activate AI mode.",
+    "Icon": "https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png",
+    "Sileodepiction": "https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai",
+    "Author": "zqbb",
+    "Section": "zqbb Tweaks"
+  },
+  "cn.zqbb.hello.jailport|iphoneos-arm64e": {
+    "Name": "HelloJailPort",
+    "Description": "越狱插件、依赖与文件的可视化备份和恢复",
+    "Icon": "https://apt.002599.xyz/web/icon/cn.zqbb.hello.jailport.png",
+    "Sileodepiction": "https://apt.002599.xyz/web/cn.zqbb.hello.jailport",
+    "Author": "zqbb",
+    "Section": "Applications"
+  },
+  "cn.zqbb.hello.mnt|iphoneos-arm64e": {
+    "Name": "HelloMnt",
+    "Description": "Relaxin 挂载器!",
+    "Icon": "https://rootless.002599.xyz/web/icon/cn.zqbb.hello.mnt.png",
+    "Sileodepiction": "https://rootless.002599.xyz/web/cn.zqbb.hello.mnt",
+    "Author": "zqbb",
+    "Section": "zqbb Tweaks"
+  },
+  "preferenceloader.top|iphoneos-arm64e": {
+    "Name": "PreferenceLoader (Top)",
+    "Description": "load preferences in style",
+    "Author": "Dhinak G <dhinak@dhinak.net>",
+    "Section": "System"
+  },
+  "cn.zqbb.inject.manager|iphoneos-arm64e": {
+    "Name": "RootHide Inject Manager",
+    "Description": "Configuare RootHide's Features",
+    "Icon": "https://apt.002599.xyz/web/icon/cn.zqbb.inject.manager",
+    "Sileodepiction": "https://apt.002599.xyz/web/cn.zqbb.inject.manager",
+    "Author": "zqbb, roothide",
+    "Section": "System"
+  },
+  "com.wkk.filzacrack|iphoneos-arm64e": {
+    "Name": "Filza Crack",
+    "Description": "Filza Crack",
+    "Icon": "https://s1.imagehub.cc/images/2025/04/02/754b2bb601bad95dca5cb982e7d926af.jpeg",
+    "Author": "Netskao",
+    "Section": "Tweaks"
+  },
+  "com.be-huge.floating-view|iphoneos-arm64e": {
+    "Name": "floatingView",
+    "Description": "分屏，不必太复杂，一切从简即可。（无验证免费了）",
+    "Icon": "https://s1.imagehub.cc/images/2025/01/11/a6ee9b7d3555d062c59b68c2c71c7406.png",
+    "Author": "be-huge",
+    "Section": "Tweaks"
+  },
+  "com.wkk.icleanerpro|iphoneos-arm64e": {
+    "Name": "iCleaner Pro",
+    "Description": "真正的iOS系统清理和管理实用程序，默认简体中文。",
+    "Icon": "https://s1.imagehub.cc/images/2025/01/01/3c86578830a5a4b2897f2780576e07a9.jpeg",
+    "Author": "Ivano Bilenchi",
+    "Section": "应用程序"
+  },
+  "com.wkk.storeswitcher2|iphoneos-arm64e": {
+    "Name": "StoreSwitcher2",
+    "Description": "App Store 账户快速切换，优化了账号切换逻辑，已汉化。",
+    "Icon": "https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png",
+    "Author": "苏苏",
+    "Section": "Tweaks"
+  },
+  "dopamine-basebin-link|iphoneos-arm64": {
+    "Name": "Dopamine BaseBin Link",
+    "Description": "解决无根越狱某些情况下（使用一键挂载脚本）缺失一些运行库的问题（毕竟opa334不开放挂载）",
+    "Author": "opa334 <opa334@protonmail.com>",
+    "Section": "Tweaks"
+  }
+}
