@@ -1,0 +1,10 @@
+{
+  "说明": "自动同步配置：每项是一个要跟随的上游插件。source 是上游源地址，package 是插件包名，arch 是架构。想加插件就往 items 里加一项。",
+  "items": [
+    {
+      "source": "https://oryanfang.github.io/repo/",
+      "package": "com.oryanfang.xrkit",
+      "arch": "iphoneos-arm64e"
+    }
+  ]
+}
