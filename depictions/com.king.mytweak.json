@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "",
+  "tintColor": "#007AFF",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## MyTweak\n插件说明写在这里，支持 Markdown。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "king"
+        }
+      ]
+    },
+    {
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**1.0** 首个版本"
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}
