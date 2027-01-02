@@ -192,17 +192,17 @@ Package: com.flex2areo.apptools15roothide
 Depends: mobilesubstrate
 Maintainer: aReo
 Architecture: iphoneos-arm64e
-Version: 3.1.1
-Installed-Size: 6252
+Version: 3.1.2
+Installed-Size: 7348
 Name: AppTools15-17(Roothide)
 Description: AppTools for iOS15-17 Roothide
 Author: aReo
 Section: RootHide
-Filename: ./debs/com.flex2areo.apptools15roothide_3.1.1_iphoneos-arm64e.deb
-Size: 2640796
-MD5sum: 0b948c07c37b7952613fdd93c94085ef
-SHA1: 4e9ed0673d7a0fc6a742bf1f8adb99063dcbd54e
-SHA256: ac61d26e94f35ab18d4251ace9e87d96b5014047afa4bdee14330ccec208ac36
+Filename: ./debs/com.flex2areo.apptools15roothide_3.1.2_iphoneos-arm64e.deb
+Size: 3048760
+MD5sum: b00f768feebdf642009699f66779568b
+SHA1: bfd3ef73c7bae9ad674ed982b1533cdf3f186124
+SHA256: 531a8637a87a844929b1c23830b5f19ef1820ef97797df5286a2089d345764bf
 
 Package: com.opa334.altlist
 Depends: firmware (>=7.0)
